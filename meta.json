@@ -1,0 +1,27 @@
+{
+  "scope": "flow",
+  "today": {
+    "text": "every install meets a sign-up wall with the notification and location prompts on top, then an account form, then one Pro sheet",
+    "source": "audit_frames"
+  },
+  "prices": {
+    "yearly": "35,99 €",
+    "monthly": "4,19 €",
+    "trial": "7 days",
+    "source": "their Pro sheet; what3words.com/products/pro"
+  },
+  "asks": ["First Name", "Last Name", "Country"],
+  "asks_note": "the rebuild adds one question: What will you use what3words for?",
+  "paywall": {
+    "headline": "Become a Pro member to get more from what3words",
+    "uses_answers": false
+  },
+  "rebuild": "the first screen opens on what3words instead of a sign-up wall, and the use they pick names the Pro headline",
+  "ideas": [
+    { "n": 1, "title": "Open on what3words, not on a sign-up wall", "screen": "Welcome", "outcome": "CR +8% · ARPU +17%" },
+    { "n": 2, "title": "Ask what they will use it for, and name it on Pro", "screen": "Paywall", "outcome": "CR +15–20%" },
+    { "n": 3, "title": "Ask for notifications after Pro, not in the first second", "screen": "The map", "outcome": "CR +10–15%" },
+    { "n": 4, "title": "Make the wait read their answers back", "screen": "Loader", "outcome": "CR +10–15%" },
+    { "n": 5, "title": "Put 4.8 stars and Editors’ Choice next to the price", "screen": "Paywall", "outcome": "CR +10–15%" }
+  ]
+}
